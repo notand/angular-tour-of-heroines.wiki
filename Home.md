@@ -1,3 +1,5 @@
 Welcome to the angular-tour-of-heroines wiki!
 
-Vierte Seite des Test-Wikis.
+Fünfte Version der ersten Seite des Test-Wikis.
+
+
