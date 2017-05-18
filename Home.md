@@ -1,5 +1,9 @@
+# Welcome
+
 Welcome to the angular-tour-of-heroines wiki!
 
-Fünfte Version der ersten Seite des Test-Wikis.
+Sechste Version der ersten Seite des Test-Wikis.
+
+[Meine zweite Seite](https://github.com/notand/angular-tour-of-heroines/wiki/Zweite-Seite)
 
 
