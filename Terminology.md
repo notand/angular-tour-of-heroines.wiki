@@ -95,4 +95,7 @@ Role model: [Microsoft Style Guide](https://docs.microsoft.com/en-us/windows/des
 
 ### Gender
 
-* Editor/innen
+* Editor:innen
+** to include non-binary genders
+** "*" may lead to trouble when the manual content is transformed to Markdown (which might be advisable for some easy-to-use publication workflows)
+** "_" is used in this manual for file naming.
