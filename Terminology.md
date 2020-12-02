@@ -61,12 +61,6 @@ In the XML files, these terms are marked with the `<keyword>` tag. However, ther
   * Wenn man von allen Frameworks reden will, die "edit" am Ende haben
 * (Ihr) editionsspezifisches Framework
 * Editor/in
-* "eXist-App ediarum.DB" versus "ediarum App"
-  * Achtung: Im eXist-GUI ist die App als "ediarum" gelabelt.
-  * In folgenden Fällen kann "ediarum App" verwendet werden:
-    * Wenn der Handlungskontext das eXist Dashboard ist, wo das Icon für die ediarum-App angezeigt wird. Hier ist es sinnvoll, dass das Icon "ediarum" heißt und nicht "ediarum.DB".
-    * Verkürzte Benennung als "App" erlaubt, wenn es im nahen textlichen Kontext schon mehrmals genannt wurde.
-* eXist-App Package Manager
 * Feld
 * Framework-Ordner
   * für einen Ordner, in dem ein Framework liegt. Der Ordner ist ein Unterordner des Arbeitsordners.
