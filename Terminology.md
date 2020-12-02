@@ -8,9 +8,9 @@ This list defines some key terms. The list is not comprehensive. For some terms,
 
 ### General vocabulary
 
-* Arbeitsordner
+*Arbeitsordner
 
-** für den Ordner, in dem die Frameworks liegen
+* * für den Ordner, in dem die Frameworks liegen
 
 * Anmeldedaten
 ** für "Credentials" 
