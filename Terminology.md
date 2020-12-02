@@ -10,9 +10,8 @@ This list defines some key terms. The list is not comprehensive. For some terms,
 
 *Arbeitsordner
   * für den Ordner, in dem die Frameworks liegen
-
 * Anmeldedaten
-** für "Credentials" 
+  * für "Credentials" 
 * ?? an andere weitergeben
 ** für die projektspezifischen Einstellungen, das Framework, das Add-On
 ** *Ändern?!* In Englisch wäre das "to distribute" von "Distribution". "an andere" ist auch nicht so toll. Im technischen Sinne ginge es um andere Oxygen-Instanzen. Aus Benutzer/innensicht um andere Editor/innen. --> Vllt. "für Nutzer zur Installation bzw. Update bereitstellen"
