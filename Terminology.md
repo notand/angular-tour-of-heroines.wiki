@@ -61,7 +61,6 @@ In the XML files, these terms are marked with the `<keyword>` tag. However, ther
     * Wenn der Handlungskontext das eXist Dashboard ist, wo das Icon für die ediarum-App angezeigt wird. Hier ist es sinnvoll, dass das Icon "ediarum" heißt und nicht "ediarum.DB".
     * Verkürzte Benennung als "App" erlaubt, wenn es im nahen textlichen Kontext schon mehrmals genannt wurde.
 * eXist-App Package Manager
-* Feld
 * Framework-Ordner
   * für einen Ordner, in dem ein Framework liegt. Der Ordner ist ein Unterordner des Arbeitsordners.
 * klonen
@@ -93,6 +92,8 @@ In the XML files, these terms are marked with the `<keyword>` tag. However, ther
 Role model: [Microsoft Style Guide](https://docs.microsoft.com/en-us/windows/desktop/uxguide/guidelines)
 
 * Button
+* Feld
+
 * Formulierungen für Klicken:
   * Klicken Sie das Icon xy an.
     * für Bild-Icons
