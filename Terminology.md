@@ -12,13 +12,13 @@ For ediarum specific terms of the Oxygen GUI, the corresponding terms in the tar
 
 For ediarum specific terms of the eXist-db GUI, use the German term. For general GUI terms of the eXist-db, use the English term.
 
-In the XML files, GUI terms are marked with the <uicontrol> tag.
+In the XML files, GUI terms are marked with the `<uicontrol>` tag.
 
 ### Not to be translated
 
 The following terms should not be translated. Most of them are product names.
 
-In the XML files, these terms are marked with the <keyword> tag. However, there can be terms marked as <keyword> that you need to translate.
+In the XML files, these terms are marked with the `<keyword>` tag. However, there can be terms marked as <keyword> that you need to translate.
 
 * ediarum
   * Immer klein schreiben, außer am Satzanfang oder wenn es im GUI groß geschrieben wird.
